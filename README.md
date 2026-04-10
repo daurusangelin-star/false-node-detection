@@ -20,45 +20,45 @@ We introduce a trust-based detection mechanism that analyzes sensor behavior usi
 
 The system:
 
-Collects real-time sensor data
+Collects real-time sensor data. 
 Extracts features like:
-Standard Deviation
-Temperature-Humidity Correlation
-Computes a Suspicion Score
+Standard Deviation,
+Temperature-Humidity Correlation,
+Computes a Suspicion Score.
 Classifies nodes as:
-    Legitimate
+    Legitimate or
     Fake
     
 System Architecture:
 
-Real Sensor Node (ESP32 + DHT22) → sends actual data
-Fake Node (ESP32 Attacker) → sends manipulated data
-ESP-NOW Communication Layer → wireless transmission
-Gateway Node (ESP32) → processes data
-Detection Engine → evaluates trust
-Dashboard → real-time visualization
+Real Sensor Node (ESP32 + DHT22) → sends actual data,
+Fake Node (ESP32 Attacker) → sends manipulated data,
+ESP-NOW Communication Layer → wireless transmission,
+Gateway Node (ESP32) → processes data,
+Detection Engine → evaluates trust,
+Dashboard → real-time visualization.
 
 Technologies Used:
 
-ESP32 (WiFi + ESP-NOW)
-Arduino IDE
-DHT22 Sensor
-Python / Web Dashboard (for visualization)
-Serial Communication
+ESP32 (WiFi + ESP-NOW),
+Arduino IDE,
+DHT22 Sensor,
+Web Dashboard (for visualization),
+Serial Communication.
 
 Features:
 
-Real-time IoT monitoring
-Fake node detection
-Behaviour-based authentication
-Lightweight (no heavy ML required)
-Works without cloud dependency
+Real-time IoT monitoring,
+Fake node detection,
+Behaviour-based authentication,
+Lightweight (no heavy ML required),
+Works without cloud dependency.
 
 Results:
 
-Successfully detected fake nodes with high suspicion score
-Real nodes maintained stable statistical patterns
-System works in real-time with minimal latency
+Successfully detected fake nodes with high suspicion score.
+Real nodes maintained stable statistical patterns.
+System works in real-time with minimal latency.
 
 Demo:
 
@@ -66,7 +66,7 @@ https://drive.google.com/file/d/1RWlnTSVYXwFcIl65wn6FtDzyRWkbEWn8/view?usp=shari
 
 Future Improvements:
 
-Add encryption layer (AES + trust combined)
-Multi-node consensus detection
-RSSI-based location verification
-Cloud integration
+Add encryption layer (AES + trust combined),
+Multi-node consensus detection,
+RSSI-based location verification,
+Cloud integration.
